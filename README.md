@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/SinghRaj-07/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0217-contains-duplicate](https://github.com/SinghRaj-07/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
+| [0283-move-zeroes](https://github.com/SinghRaj-07/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [1408-string-matching-in-an-array](https://github.com/SinghRaj-07/LeetCode-Solutions/tree/master/1408-string-matching-in-an-array) |
 | [1920-build-array-from-permutation](https://github.com/SinghRaj-07/LeetCode-Solutions/tree/master/1920-build-array-from-permutation) |
 ## Binary Search
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0283-move-zeroes](https://github.com/SinghRaj-07/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0541-reverse-string-ii](https://github.com/SinghRaj-07/LeetCode-Solutions/tree/master/0541-reverse-string-ii) |
 ## String Matching
 |  |
